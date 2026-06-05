@@ -1,7 +1,7 @@
 #define gitver 20191108
 Name:		sbsigntools
 Version:	0.9.4
-Release:	3
+Release:	4
 Summary:	Tool for signing secure-boot efi binaries
 Group:		System
 License:	GPLv2+
