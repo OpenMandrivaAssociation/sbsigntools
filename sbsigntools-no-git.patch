@@ -1,6 +1,6 @@
-diff -up sbsigntools-0.8/autogen.sh.nogit sbsigntools-0.8/autogen.sh
---- sbsigntools-0.8/autogen.sh.nogit	2017-09-04 18:22:49.244640635 +0200
-+++ sbsigntools-0.8/autogen.sh	2017-09-04 18:31:49.136838666 +0200
+diff -up sbsigntools-0.9.5/autogen.sh.nogit sbsigntools-0.9.5/autogen.sh
+--- sbsigntools-0.9.5/autogen.sh.nogit	2026-08-03 03:43:20.000000000 +0200
++++ sbsigntools-0.9.5/autogen.sh	2026-08-03 03:46:42.344367727 +0200
 @@ -1,31 +1,5 @@
  #!/bin/bash
  
