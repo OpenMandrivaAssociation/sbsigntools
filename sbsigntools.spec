@@ -17,6 +17,7 @@ Patch0:		%{name}-no-git.patch
 Patch2:		https://git.kernel.org/pub/scm/linux/kernel/git/jejb/sbsigntools.git/patch/?id=f12484869c9590682ac3253d583bf59b890bb826#/f12484869c9590682ac3253d583bf59b890bb826.patch
 # https://groups.io/g/sbsigntools/message/54
 Patch3:		%{name}-openssl3.patch
+Patch4:		%{name}-0.9.5-openssl4.patch
 BuildRequires:	autoconf
 BuildRequires:	automake
 BuildRequires:	libtool-base
